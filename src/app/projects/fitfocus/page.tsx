@@ -53,7 +53,7 @@ export default function FitFocusCaseStudy() {
 
         <motion.div className="glass-card p-8 mb-12" variants={fadeUp(0.2)}>
           <a
-            href="https://fitfocus.vercel.app"
+            href="https://fitfocus-three.vercel.app"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-apple text-xs px-6 py-3 floating"
