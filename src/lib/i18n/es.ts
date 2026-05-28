@@ -1,0 +1,75 @@
+const es = {
+  nav: {
+    inicio: "Inicio",
+    proyectos: "Proyectos",
+    servicios: "Servicios",
+    sobreMi: "Sobre mí",
+    contacto: "Contacto",
+    trabajemos: "Trabajemos",
+  },
+  hero: {
+    tag: "Yazid Martinez",
+    title1: "Desarrollador",
+    title2: "Web Freelance",
+    desc: "Especializado en Next.js, TypeScript y animaciones con Framer Motion. Construyo experiencias digitales cinematográficas que convierten.",
+    verProyectos: "Ver Proyectos",
+    contactame: "Contáctame",
+  },
+  projects: {
+    proyectoTemplate: "Proyecto {n}",
+    verProyecto: "Ver proyecto",
+    gavicomTitle: "GAVICOM SAS",
+    gavicomSub: "Sitio Corporativo · Catálogo Técnico Ferroviario",
+    gavicomDesc:
+      "Plataforma B2B con catálogo de 47 productos ferroviarios, buscador técnico, mapa interactivo de cobertura nacional y sistema de cotización vía WhatsApp. Diseñado para ingenieros y compradores del sector ferroviario colombiano.",
+    portafolioTitle: "Portafolio Personal",
+    portafolioSub: "Experiencia Digital Cinematográfica",
+    portafolioDesc:
+      "Mi portafolio personal con diseño Apple-dark, cursor magnético, scroll suave con Lenis y secciones a pantalla completa. Construido para demostrar habilidades en animación, interacción y diseño de alta gama.",
+    fitfocusTitle: "FitFocus",
+    fitfocusSub: "SaaS · Gestión para Entrenadores",
+    fitfocusDesc:
+      "SaaS pensado para entrenadores personales independientes que necesitan organizar alumnos, rutinas y cobranzas. Nació como un boceto de fin de semana y se convirtió en producto funcional con dashboard, calendario semanal de ejercicios y control de pagos.",
+  },
+  about: {
+    tag: "Acerca de mí",
+    title: "Transformando ",
+    titleAccent: "ideas en código",
+    desc: "Desarrollador web freelance con experiencia en Next.js, TypeScript y Tailwind CSS. Me apasiona crear sitios web cinematográficos, ultrarrápidos y optimizados para conversión. Cada proyecto es una oportunidad de superar expectativas.",
+    masSobreMi: "Más sobre mí",
+  },
+  cta: {
+    title: "¿Listo para ",
+    titleAccent: "construir algo grande?",
+    desc: "Trabajemos juntos para crear una experiencia digital que impulse tu negocio al siguiente nivel.",
+    iniciar: "Iniciar Proyecto",
+    verPortafolio: "Ver Portafolio",
+  },
+  services: {
+    tag: "Servicios",
+    title: "Lo que ",
+    titleAccent: "ofrezco",
+    desc: "De la idea al deploy. Soluciones web completas con tecnología moderna.",
+    sitiosCorp: "Sitios Corporativos",
+    sitiosCorpDesc: "Presencia web profesional con diseño cinematográfico, SEO integrado y experiencia de usuario premium.",
+    landing: "Landing Pages",
+    landingDesc: "Páginas de alto impacto diseñadas para convertir visitantes en clientes. Rápidas, modernas y responsivas.",
+    catalogos: "Catálogos Técnicos",
+    catalogosDesc: "Catálogos digitales con buscador, filtros, lightbox de imágenes y administración de productos.",
+    redes: "Rediseño Web",
+    redesDesc: "Transformación de sitios existentes a tecnología moderna con preservación de SEO y URLs.",
+    seo: "SEO Técnico",
+    seoDesc: "Configuración completa de metadata, JSON-LD, Open Graph, sitemaps y Google Search Console.",
+    deploy: "Deploy & DevOps",
+    deployDesc: "Despliegue en Vercel con integración continua desde GitHub, dominio personalizado y SSL.",
+    noVes: "¿No ves lo que necesitas?",
+    noVesDesc: "Cada proyecto es único. Hablemos y encontramos la mejor solución para tu idea.",
+    hablemos: "Hablemos",
+  },
+  footer: {
+    desc: "Desarrollador Web Freelance",
+    derechos: "Todos los derechos reservados.",
+  },
+} as const;
+
+export default es;

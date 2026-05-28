@@ -1,0 +1,75 @@
+const en = {
+  nav: {
+    inicio: "Home",
+    proyectos: "Projects",
+    servicios: "Services",
+    sobreMi: "About",
+    contacto: "Contact",
+    trabajemos: "Let's Talk",
+  },
+  hero: {
+    tag: "Yazid Martinez",
+    title1: "Freelance",
+    title2: "Web Developer",
+    desc: "Specialized in Next.js, TypeScript and animations with Framer Motion. I build cinematic digital experiences that convert.",
+    verProyectos: "View Projects",
+    contactame: "Get in Touch",
+  },
+  projects: {
+    proyectoTemplate: "Project {n}",
+    verProyecto: "View project",
+    gavicomTitle: "GAVICOM SAS",
+    gavicomSub: "Corporate Site · Railway Technical Catalog",
+    gavicomDesc:
+      "B2B platform with a catalog of 47 railway products, technical search engine, interactive coverage map and WhatsApp quoting system. Designed for engineers and buyers in the Colombian railway sector.",
+    portafolioTitle: "Personal Portfolio",
+    portafolioSub: "Cinematic Digital Experience",
+    portafolioDesc:
+      "My personal portfolio with Apple-dark design, magnetic cursor, smooth scroll with Lenis and full-screen sections. Built to showcase skills in animation, interaction and high-end design.",
+    fitfocusTitle: "FitFocus",
+    fitfocusSub: "SaaS · Trainer Management",
+    fitfocusDesc:
+      "SaaS built for independent personal trainers who need to manage students, routines and payments. Started as a weekend sketch and evolved into a functional product with dashboard, weekly exercise calendar and payment tracking.",
+  },
+  about: {
+    tag: "About me",
+    title: "Turning ",
+    titleAccent: "ideas into code",
+    desc: "Freelance web developer experienced in Next.js, TypeScript and Tailwind CSS. I'm passionate about building cinematic, ultra-fast websites optimized for conversion. Every project is an opportunity to exceed expectations.",
+    masSobreMi: "More about me",
+  },
+  cta: {
+    title: "Ready to ",
+    titleAccent: "build something great?",
+    desc: "Let's work together to create a digital experience that takes your business to the next level.",
+    iniciar: "Start a Project",
+    verPortafolio: "View Portfolio",
+  },
+  services: {
+    tag: "Services",
+    title: "What I ",
+    titleAccent: "offer",
+    desc: "From idea to deploy. Complete web solutions with modern technology.",
+    sitiosCorp: "Corporate Sites",
+    sitiosCorpDesc: "Professional web presence with cinematic design, integrated SEO and premium user experience.",
+    landing: "Landing Pages",
+    landingDesc: "High-impact pages designed to convert visitors into customers. Fast, modern and responsive.",
+    catalogos: "Technical Catalogs",
+    catalogosDesc: "Digital catalogs with search, filters, image lightbox and product management.",
+    redes: "Web Redesign",
+    redesDesc: "Transformation of existing sites to modern technology with SEO and URL preservation.",
+    seo: "Technical SEO",
+    seoDesc: "Complete metadata, JSON-LD, Open Graph, sitemaps and Google Search Console setup.",
+    deploy: "Deploy & DevOps",
+    deployDesc: "Vercel deployment with continuous integration from GitHub, custom domain and SSL.",
+    noVes: "Don't see what you need?",
+    noVesDesc: "Every project is unique. Let's talk and find the best solution for your idea.",
+    hablemos: "Let's Talk",
+  },
+  footer: {
+    desc: "Freelance Web Developer",
+    derechos: "All rights reserved.",
+  },
+} as const;
+
+export default en;

@@ -99,14 +99,14 @@ export default function FitFocusCaseStudy() {
           <h2 className="text-2xl font-black text-white mb-6">Características Implementadas</h2>
           <div className="space-y-3">
             {[
-              "Landing page con hero animado y orbes pulsantes",
+              "Landing page con hero animado y orbes pulsantes (verde esmeralda)",
               "Login con validación, spinner y feedback visual",
               "Dashboard con CRUD completo de alumnos (añadir/eliminar)",
               "Calendario semanal de ejercicios por alumno",
               "Control de pagos con toggle Pagado/Pendiente",
               "Persistencia de datos en localStorage",
               "Contadores en vivo: activos, pagados y pendientes",
-              "Diseño oscuro con glassmorphism y acentos dorados",
+              "Diseño oscuro con glassmorphism y acentos verde esmeralda",
               "Sistema modular de animaciones (AnimateOnScroll, variants)",
               "Totalmente responsivo (desktop + mobile)",
             ].map((feat, i) => (

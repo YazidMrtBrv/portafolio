@@ -1,17 +1,22 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { DM_Sans, Urbanist } from "next/font/google";
 import "./globals.css";
+import { I18nProvider } from "@/lib/i18n/I18nProvider";
+import SmoothScroll from "@/components/SmoothScroll";
+import MagneticCursor from "@/components/MagneticCursor";
 import Navbar from "./navbar";
 import Footer from "./footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const dmSans = DM_Sans({
+  variable: "--font-dm-sans",
   subsets: ["latin"],
+  weight: ["400", "500", "700"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const urbanist = Urbanist({
+  variable: "--font-urbanist",
   subsets: ["latin"],
+  weight: ["700", "800", "900"],
 });
 
 export const metadata: Metadata = {
@@ -22,18 +27,9 @@ export const metadata: Metadata = {
   description:
     "Soy Yazid Martinez, desarrollador web freelance especializado en Next.js, TypeScript y Tailwind CSS. Creo sitios modernos, cinematográficos y de alto rendimiento.",
   keywords: [
-    "Yazid Martinez",
-    "desarrollador web",
-    "next.js",
-    "freelancer",
-    "colombia",
-    "landing page",
-    "sitio web corporativo",
-    "frontend",
-    "react",
-    "typescript",
-    "tailwind css",
-    "barranquilla",
+    "Yazid Martinez", "desarrollador web", "next.js", "freelancer",
+    "colombia", "landing page", "frontend", "react", "typescript",
+    "tailwind css", "barranquilla",
   ],
   metadataBase: new URL("https://portafolio.vercel.app"),
   openGraph: {
@@ -54,20 +50,18 @@ export const metadata: Metadata = {
   robots: "index, follow",
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html
-      lang="es"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col bg-[#0a0a0a] text-[#f5f5f5]">
-        <Navbar />
-        <main className="flex-1">{children}</main>
-        <Footer />
+    <html lang="es" className={`${dmSans.variable} ${urbanist.variable} antialiased`}>
+      <body>
+        <I18nProvider>
+          <MagneticCursor />
+          <Navbar />
+          <SmoothScroll>
+            {children}
+          </SmoothScroll>
+          <Footer />
+        </I18nProvider>
       </body>
     </html>
   );

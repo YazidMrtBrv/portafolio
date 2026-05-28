@@ -3,19 +3,21 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
+import { useI18n } from "@/lib/i18n/I18nProvider";
 
-const links = [
-  { href: "/", label: "Inicio" },
-  { href: "/projects", label: "Proyectos" },
-  { href: "/services", label: "Servicios" },
-  { href: "/about", label: "Sobre mí" },
-  { href: "/contact", label: "Contacto" },
+const links: { href: string; labelKey: string }[] = [
+  { href: "/", labelKey: "nav.inicio" },
+  { href: "/projects", labelKey: "nav.proyectos" },
+  { href: "/services", labelKey: "nav.servicios" },
+  { href: "/about", labelKey: "nav.sobreMi" },
+  { href: "/contact", labelKey: "nav.contacto" },
 ];
 
 export default function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
+  const { t, locale, toggleLocale } = useI18n();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 60);
@@ -30,11 +32,11 @@ export default function Navbar() {
       animate={{ y: 0 }}
       transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] as const, delay: 0.2 }}
     >
-      <div className="max-w-6xl mx-auto">
+      <div className="max-w-7xl mx-auto">
         <motion.div
           className={`flex items-center justify-between transition-all duration-500 ${
             scrolled
-              ? "mt-2 rounded-2xl glass shadow-2xl shadow-black/30 px-5 h-14"
+              ? "mt-2 rounded-2xl bg-white/5 backdrop-blur-xl border border-white/10 px-5 h-14"
               : "mt-5 rounded-none bg-transparent px-0 h-16"
           }`}
           layout
@@ -42,13 +44,13 @@ export default function Navbar() {
         >
           <Link href="/" className="flex items-center gap-2 group">
             <motion.span
-              className="w-2 h-2 bg-gold rounded-none"
+              className="w-2 h-2 bg-[#DEFF9A] rounded-none"
               whileHover={{ rotate: 180 }}
               transition={{ duration: 0.4 }}
             />
             <span className="text-base font-bold tracking-tight text-white/90">
-              Portafolio
-              <span className="text-gold font-mono text-xs ml-0.5">.dev</span>
+              Yazid
+              <span className="text-[#DEFF9A] font-mono text-xs ml-0.5">.dev</span>
             </span>
           </Link>
 
@@ -59,15 +61,15 @@ export default function Navbar() {
                 <Link key={link.href} href={link.href} className="relative px-3 py-2">
                   <motion.span
                     className={`text-sm font-medium transition-colors duration-300 ${
-                      isActive ? "text-gold" : "text-zinc-400 hover:text-white"
+                      isActive ? "text-[#DEFF9A]" : "text-zinc-400 hover:text-white"
                     }`}
                     whileHover={{ y: -1 }}
                   >
-                    {link.label}
+                    {t(link.labelKey as any)}
                   </motion.span>
                   {isActive && (
                     <motion.span
-                      className="absolute bottom-0 left-3 right-3 h-[1.5px] bg-gradient-to-r from-gold/60 to-transparent"
+                      className="absolute bottom-0 left-3 right-3 h-[1.5px] bg-gradient-to-r from-[#DEFF9A]/60 to-transparent"
                       layoutId="nav-indicator"
                       transition={{ type: "spring", stiffness: 300, damping: 30 }}
                     />
@@ -77,9 +79,30 @@ export default function Navbar() {
             })}
           </nav>
 
-          <Link href="/contact" className="btn-apple text-[10px] px-5 py-2.5">
-            Trabajemos
-          </Link>
+          <div className="flex items-center gap-2">
+            <button
+              onClick={toggleLocale}
+              data-magnetic
+              className={`text-[10px] font-bold uppercase tracking-widest border transition-all ${
+                scrolled
+                  ? "px-2.5 py-1.5 border-white/10 text-zinc-500 hover:text-white hover:border-white/20"
+                  : "px-3 py-2 border-white/10 text-zinc-500 hover:text-white hover:border-white/20"
+              }`}
+            >
+              {locale === "es" ? "EN" : "ES"}
+            </button>
+            <Link
+              href="/contact"
+              data-magnetic
+              className={`text-[10px] font-bold uppercase tracking-widest transition-all whitespace-nowrap ${
+                scrolled
+                  ? "px-4 py-2 bg-[#DEFF9A] text-black hover:bg-white"
+                  : "px-7 py-3 bg-[#DEFF9A] text-black hover:bg-white"
+              }`}
+            >
+              {t("nav.trabajemos" as any)}
+            </Link>
+          </div>
         </motion.div>
       </div>
     </motion.header>
